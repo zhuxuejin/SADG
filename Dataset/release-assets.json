@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "dataset": "Dataset",
+  "created_utc": "2026-12-03T09:09:35.841699+00:00",
+  "compression": "ZIP_STORED",
+  "max_zip_bytes": 1000000000,
+  "independent_zip_files": true,
+  "restore": "Extract every dataset-part-*.zip into the same destination; all members are under Dataset/.",
+  "source_file_count": 12081,
+  "source_bytes": 10030086780,
+  "empty_directory_count": 0,
+  "content": {
+    "benign_apk_files": 12000,
+    "malware_apk_files": 0,
+    "malware_family_csv_files": 78,
+    "root_metadata_csv_files": 3
+  },
+  "content_note": "12,000 APK files are in benign_apks. Malware families are represented by 78 CSV metadata files; this Dataset contains no malware APK files.",
+  "file_manifest": {
+    "file": "dataset-files.jsonl",
+    "size": 2655514,
+    "sha256": "215ed451f67dc0c2be140ef450f9e29e857e2517d3e24eb7b1d45e5e28678860",
+    "file_count": 12081
+  },
+  "assets": [
+    {
+      "file": "dataset-part-001.zip",
+      "size": 999622944,
+      "sha256": "ab402fea2f7d633d7ae1f7a6d1d32da8499999771e2cbe81527daa68f6183154",
+      "file_count": 1854,
+      "directory_count": 0,
+      "uncompressed_bytes": 999155714
+    },
+    {
+      "file": "dataset-part-002.zip",
+      "size": 999825268,
+      "sha256": "496c613344a0774fa718c6287cb83b546c543861fa246313dda137e6f8d44718",
+      "file_count": 1948,
+      "directory_count": 0,
+      "uncompressed_bytes": 999334350
+    },
+    {
+      "file": "dataset-part-003.zip",
+      "size": 999822905,
+      "sha256": "d7d55bb2501231371bdc128b44a72aaa112005fe98bc89228f885cf7610a6cdf",
+      "file_count": 1926,
+      "directory_count": 0,
+      "uncompressed_bytes": 999337531
+    },
+    {
+      "file": "dataset-part-004.zip",
+      "size": 999785833,
+      "sha256": "34c094d24b8f67006fa6d6bbaa4b8b01c94fcfb5f04a9be168f61b1fd0075db6",
+      "file_count": 1889,
+      "directory_count": 0,
+      "uncompressed_bytes": 999309783
+    },
+    {
+      "file": "dataset-part-005.zip",
+      "size": 998007956,
+      "sha256": "64d48222c96d41884feafe28c17b7d7a4f40fb2cc3298a020fb1146597de28ba",
+      "file_count": 1439,
+      "directory_count": 0,
+      "uncompressed_bytes": 997645306
+    },
+    {
+      "file": "dataset-part-006.zip",
+      "size": 999895400,
+      "sha256": "4dd6acab7aa462e9b666d2ba73507cc9a18f76c069bfd2c0a86b794b41b185a3",
+      "file_count": 621,
+      "directory_count": 0,
+      "uncompressed_bytes": 999738886
+    },
+    {
+      "file": "dataset-part-007.zip",
+      "size": 999558929,
+      "sha256": "1a2406ac3c4260bd9cc4ce7431dc7032e7b714ca5bb9308222635be021924f6d",
+      "file_count": 572,
+      "directory_count": 0,
+      "uncompressed_bytes": 999414763
+    },
+    {
+      "file": "dataset-part-008.zip",
+      "size": 997873455,
+      "sha256": "741fa98c7facaf84b0d356e401b35f89d6b488f041c1bfce37d3d9b94a84f496",
+      "file_count": 560,
+      "directory_count": 0,
+      "uncompressed_bytes": 997732313
+    },
+    {
+      "file": "dataset-part-009.zip",
+      "size": 999961849,
+      "sha256": "8b811a3775c317ff56bbac674507f61c1d8eec7bf92c79fc14bef85e66325d13",
+      "file_count": 593,
+      "directory_count": 0,
+      "uncompressed_bytes": 999812391
+    },
+    {
+      "file": "dataset-part-010.zip",
+      "size": 998963558,
+      "sha256": "1e21fde658fb75b71684b65f44c9df85c9fd91c15f15455832e359153823fbb9",
+      "file_count": 579,
+      "directory_count": 0,
+      "uncompressed_bytes": 998817628
+    },
+    {
+      "file": "dataset-part-011.zip",
+      "size": 39806073,
+      "sha256": "737b83415f79ca49864f8962abdf12c9ec620bb9d1b1c014ccf12648dda4332c",
+      "file_count": 100,
+      "directory_count": 0,
+      "uncompressed_bytes": 39788115
+    }
+  ]
+}
