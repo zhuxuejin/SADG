@@ -1,0 +1,13 @@
+.venv*/
+.cache/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+data/
+runs/
+splits/
+verification/
+checkpoints/
+*.pt
+*.joblib
+*.apk

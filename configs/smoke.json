@@ -1,0 +1,12 @@
+{
+  "model": {
+    "token_dim": 12, "gru_hidden": 8, "graph_dim": 16,
+    "score_dim": 8, "graph_score_dim": 8, "heads": 2,
+    "feature_buckets": 512, "encoding_batch_size": 32
+  },
+  "train": {
+    "epochs": 2, "patience": 2, "batch_size": 4, "anchors": 2,
+    "fanouts": [2, 1, 1], "budget": 5, "beta_candidates": [0.1],
+    "device": "cpu", "threads": 2
+  }
+}

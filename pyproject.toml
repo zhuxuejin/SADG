@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sadg-experiments"
+version = "0.1.0"
+description = "SADG Android malware detection experiments"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10,<3.13"
+dependencies = ["numpy==1.26.4", "torch>=2.3", "scipy==1.13.1", "scikit-learn==1.5.2", "matplotlib==3.9.4", "contourpy==1.3.2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+xgb = ["xgboost-cpu==2.1.4"]
+apk-smoke = ["cryptography>=43,<47"]
+external = ["androguard==4.1.3", "networkx==3.4.2", "gensim==4.4.0", "torchvision>=0.18", "transformers>=4.40,<5"]
+
+[project.scripts]
+sadg = "sadg.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sadg*"]
+
+[tool.setuptools.package-data]
+"sadg.external" = ["androanalyzer_assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
