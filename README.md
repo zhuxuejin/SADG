@@ -8,7 +8,7 @@ The Python package, configurations, tests and detailed method documentation are 
 
 ## Dataset download
 
-The complete contents of the supplied `Dataset` directory are distributed as independent ZIP assets in the [dataset release](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/tag/dataset-v1). Download every `dataset-part-*.zip` and extract them into the same parent directory; each archive contains paths beginning with `Dataset/`. The result restores the original directory structure. Individual files are not split across archives.
+Download the complete dataset from the [Dataset directory](Dataset/#download-the-dataset). It lists direct links to all 11 ZIP archives and instructions for restoring the original directory structure.
 
 `Dataset/` in Git contains all CSV metadata tables. The release additionally contains the APK files, a per-file SHA-256 inventory, archive sizes and checksums. Verify the archive checksums against `SHA256SUMS.txt` before extraction. Git cloning alone does not download the APK release assets.
 
