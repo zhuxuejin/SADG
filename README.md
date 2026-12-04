@@ -14,7 +14,7 @@ The complete contents of the supplied `Dataset` directory are distributed as ind
 
 `Dataset/` in Git contains all CSV metadata tables. The release additionally contains the APK files, a per-file SHA-256 inventory, archive sizes and checksums. Verify the archive checksums against `SHA256SUMS.txt` before extraction. Git cloning alone does not download the APK release assets.
 
-The supplied snapshot contains 12,000 APK files under `Dataset/benign_apks`, three top-level CSV manifests/count tables, and 78 malware-family CSV tables. The malware manifest records 25,000 entries; the supplied snapshot has no malware APK binaries.
+The supplied snapshot contains 12,000 APK files under `Dataset/benign_apks`, three top-level CSV manifests/count tables, and 78 malware-family CSV tables. The malware manifest records 25,000 entries. Due to the security risks associated with malware distribution, malicious APK files are not included in this public release. To request access to the original malware APK samples, please contact the author at [zxj@cwxu.edu.cn](mailto:zxj@cwxu.edu.cn) and describe your intended use.
 
 Dataset labels and provenance are inherited from the supplied manifests. APKs retain their respective upstream rights; the repository's MIT license applies to this project's code and does not relicense third-party APKs. See [dataset snapshot notes](Dataset/README.md).
 
