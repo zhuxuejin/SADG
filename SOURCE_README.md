@@ -16,7 +16,7 @@ See [Implementation details](docs/IMPLEMENTATION.md) for model settings, static 
 | Diagnostics | Sampling coverage, function-content masking, stage timing, and evaluation of externally validated transformed pairs |
 | Outputs | Predictions and metrics, model checkpoints, CSV/JSON records, and PDF/PNG/LaTeX exports |
 
-AppDNA, CorDroid, AndroAnalyzer, ISCMVD, and ACE have separate feature pipelines, models, and training entry points. Their published-method coverage, required resources and explicit implementation choices are described in [External baselines](docs/EXTERNAL_BASELINES.md). These additions were edited and checked statically; no baseline training, tests, APK analysis or reproduced numerical results are claimed by this update. APK transformation generation remains outside this package; see [Evaluation](docs/EVALUATION.md).
+AppDNA, CorDroid, AndroAnalyzer, ISCMVD, and ACE have separate feature pipelines, models, and training entry points. Their published-method coverage, required resources and explicit implementation choices are described in [External baselines](docs/EXTERNAL_BASELINES.md). See [Evaluation](docs/EVALUATION.md).
 
 Call resolution records the invocation site and the rule for each recovered target. Its framework support is an explicit, finite set of scheduling rules; it does not implement complete Android lifecycle or reflection analysis. The [extraction scope and version-migration instructions](docs/DATA.md#static-extraction) describe the supported behavior and how to rebuild earlier graphs, token caches, and models.
 
