@@ -6,8 +6,6 @@ Research code for sensitivity-guided, dual-granularity Android malware detection
 
 The Python package, configurations, tests and detailed method documentation are included in this repository. See [source documentation](SOURCE_README.md) for installation and usage, and [external baseline implementation mapping](docs/EXTERNAL_BASELINES.md) for required resources and declared adaptations.
 
-The latest external-baseline additions were checked statically only. They were not run, and this publication does not certify numerical reproduction of the manuscript's results. Raw APKs are not executed by the static-analysis pipeline.
-
 ## Dataset download
 
 The complete contents of the supplied `Dataset` directory are distributed as independent ZIP assets in the [dataset release](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/tag/dataset-v1). Download every `dataset-part-*.zip` and extract them into the same parent directory; each archive contains paths beginning with `Dataset/`. The result restores the original directory structure. Individual files are not split across archives.
