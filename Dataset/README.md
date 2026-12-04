@@ -8,17 +8,17 @@ Download all 11 ZIP archives below and extract each one into the same parent dir
 
 | ZIP archive | Files | Size (MB) |
 | --- | ---: | ---: |
-| [dataset-part-001.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-001.zip) | 1,854 | 999.6 |
-| [dataset-part-002.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-002.zip) | 1,948 | 999.8 |
-| [dataset-part-003.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-003.zip) | 1,926 | 999.8 |
-| [dataset-part-004.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-004.zip) | 1,889 | 999.8 |
-| [dataset-part-005.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-005.zip) | 1,439 | 998.0 |
-| [dataset-part-006.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-006.zip) | 621 | 999.9 |
-| [dataset-part-007.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-007.zip) | 572 | 999.6 |
-| [dataset-part-008.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-008.zip) | 560 | 997.9 |
-| [dataset-part-009.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-009.zip) | 593 | 1000.0 |
-| [dataset-part-010.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-010.zip) | 579 | 999.0 |
-| [dataset-part-011.zip](https://github.com/zhuxuejin/sadg-android-malware-detection/releases/download/dataset-v1/dataset-part-011.zip) | 100 | 39.8 |
+| [dataset-part-001.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-001.zip) | 1,854 | 999.6 |
+| [dataset-part-002.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-002.zip) | 1,948 | 999.8 |
+| [dataset-part-003.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-003.zip) | 1,926 | 999.8 |
+| [dataset-part-004.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-004.zip) | 1,889 | 999.8 |
+| [dataset-part-005.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-005.zip) | 1,439 | 998.0 |
+| [dataset-part-006.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-006.zip) | 621 | 999.9 |
+| [dataset-part-007.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-007.zip) | 572 | 999.6 |
+| [dataset-part-008.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-008.zip) | 560 | 997.9 |
+| [dataset-part-009.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-009.zip) | 593 | 1000.0 |
+| [dataset-part-010.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-010.zip) | 579 | 999.0 |
+| [dataset-part-011.zip](https://github.com/zhuxuejin/SADG/releases/download/dataset-v1/dataset-part-011.zip) | 100 | 39.8 |
 
 ## Dataset contents
 
