@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 312" width="870" height="312" role="img" aria-labelledby="title">
+  <title id="title">SADG — Android Malware Detection</title>
+  <style>
+    .wordmark { fill: #202124; }
+    @media (prefers-color-scheme: dark) {
+      .wordmark { fill: #f0f6fc; }
+    }
+  </style>
+
+  <g transform="translate(10 11)">
+    <path fill="#295bb4" d="M194 38H78Q67 38 60 47L22 99Q13 111 23 121L65 162Q71 169 81 169H195L214 188L193 213H82L53 238L68 261L77 254H215Q224 254 231 246L267 196Q275 185 267 175L234 133Q228 125 216 125H103L77 103L95 80H171Z"/>
+    <circle fill="#295bb4" cx="36" cy="254" r="35"/>
+    <path fill="#00a58f" d="M193 38H212L250 16L258 32L215 56L258 80L250 97L208 73H191L170 80Z"/>
+    <g fill="#00a58f">
+      <circle cx="262" cy="23" r="23"/>
+      <circle cx="262" cy="87" r="23"/>
+    </g>
+  </g>
+
+  <g class="wordmark" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="338" y="157" font-size="155" textLength="455" lengthAdjust="spacingAndGlyphs">SADG</text>
+    <text x="338" y="220" font-size="48" textLength="519" lengthAdjust="spacingAndGlyphs">ANDROID MALWARE</text>
+    <text x="338" y="276" font-size="48" textLength="301" lengthAdjust="spacingAndGlyphs">DETECTION</text>
+  </g>
+</svg>

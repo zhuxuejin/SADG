@@ -1,4 +1,8 @@
-# SADG: Android Malware Detection
+<p align="center">
+  <img src="docs/assets/sadg-logo.svg" alt="SADG — Android Malware Detection" width="420">
+</p>
+
+# Sensitivity-Aware Dual-Granularity Graph Learning for Android Malware Detection
 
 Research code for sensitivity-guided, dual-granularity Android malware detection, with independent AppDNA, CorDroid, AndroAnalyzer, ISCMVD and ACE baseline implementations.
 
